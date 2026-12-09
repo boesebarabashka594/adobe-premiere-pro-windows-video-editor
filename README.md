@@ -1,0 +1,1 @@
+# adobe-premiere-pro-windows-video-editor
